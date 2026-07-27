@@ -17,6 +17,7 @@ class ErpClient
         $this->client = new Client([
             'base_uri' => $this->baseUrl,
             'timeout' => 10.0,
+            'verify' => false,
             'headers' => [
                 'Accept' => 'application/json',
                 'Content-Type' => 'application/json',
@@ -65,6 +66,8 @@ class ErpClient
                 }
             } elseif (isset($errorData['message'])) {
                  $mensaje = $errorData['message'];
+            } else {
+                 $mensaje = "Error en la petición. Respuesta cruda: " . substr($responseBody, 0, 200);
             }
             
             // Log para debug
