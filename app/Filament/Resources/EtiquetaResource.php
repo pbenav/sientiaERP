@@ -62,11 +62,11 @@ class EtiquetaResource extends Resource
                             ->searchable()
                             ->preload()
                             ->createOptionForm([
-                                Forms\Components\TextInput::make('nombre')->required(),
-                                Forms\Components\TextInput::make('ancho_etiqueta')->numeric()->required(),
-                                Forms\Components\TextInput::make('alto_etiqueta')->numeric()->required(),
-                                Forms\Components\TextInput::make('filas')->numeric()->required(),
-                                Forms\Components\TextInput::make('columnas')->numeric()->required(),
+                                Forms\Components\TextInput::make('nombre')->label('Nombre')->required(),
+                                Forms\Components\TextInput::make('ancho_etiqueta')->label('Ancho Etiqueta')->numeric()->required(),
+                                Forms\Components\TextInput::make('alto_etiqueta')->label('Alto Etiqueta')->numeric()->required(),
+                                Forms\Components\TextInput::make('filas')->label('Filas')->numeric()->required(),
+                                Forms\Components\TextInput::make('columnas')->label('Columnas')->numeric()->required(),
                             ])
                             ->createOptionUsing(fn (array $data) => \App\Models\LabelFormat::create([...$data, 'activo' => true])->id)
                             ->live(),

@@ -42,61 +42,78 @@ class LabelFormatResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('nombre')
+                    ->label('Nombre')
                     ->required()
                     ->maxLength(255),
                 Forms\Components\TextInput::make('tipo')
+                    ->label('Tipo')
                     ->required(),
                 Forms\Components\TextInput::make('document_width')
+                    ->label('Ancho Documento')
                     ->required()
                     ->numeric()
                     ->default(210.00),
                 Forms\Components\TextInput::make('document_height')
+                    ->label('Alto Documento')
                     ->required()
                     ->numeric()
                     ->default(297.00),
                 Forms\Components\TextInput::make('label_width')
+                    ->label('Ancho Etiqueta')
                     ->required()
                     ->numeric(),
                 Forms\Components\TextInput::make('label_height')
+                    ->label('Alto Etiqueta')
                     ->required()
                     ->numeric(),
                 Forms\Components\TextInput::make('labels_per_row')
+                    ->label('Etiquetas por Fila')
                     ->required()
                     ->numeric(),
                 Forms\Components\TextInput::make('labels_per_column')
+                    ->label('Etiquetas por Columna')
                     ->numeric()
                     ->default(null),
                 Forms\Components\TextInput::make('labels_per_sheet')
+                    ->label('Etiquetas por Hoja')
                     ->numeric()
                     ->default(null),
                 Forms\Components\TextInput::make('margin_top')
+                    ->label('Margen Superior')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('margin_bottom')
+                    ->label('Margen Inferior')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('margin_left')
+                    ->label('Margen Izquierdo')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('margin_right')
+                    ->label('Margen Derecho')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('horizontal_spacing')
+                    ->label('Espaciado Horizontal')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('vertical_spacing')
+                    ->label('Espaciado Vertical')
                     ->required()
                     ->numeric()
                     ->default(0.00),
                 Forms\Components\TextInput::make('manufacturer')
+                    ->label('Fabricante')
                     ->maxLength(255)
                     ->default(null),
                 Forms\Components\TextInput::make('model_number')
+                    ->label('Nº Modelo')
                     ->maxLength(255)
                     ->default(null),
                 Forms\Components\Toggle::make('activo')
