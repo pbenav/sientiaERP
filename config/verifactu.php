@@ -8,7 +8,7 @@ return [
     */
 
     'nif_emisor' => env('VERIFACTU_NIF_EMISOR', 'B00000000'),
-    'nombre_emisor' => env('VERIFACTU_NOMBRE_EMISOR', 'SienteERP Demo User'),
+    'nombre_emisor' => env('VERIFACTU_NOMBRE_EMISOR', 'sientiaERP Demo User'),
     
     // AEAT Endpoints (Pruebas / Producción)
     'endpoints' => [

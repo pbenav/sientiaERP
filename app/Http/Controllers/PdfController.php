@@ -92,7 +92,7 @@ class PdfController extends Controller
         $chars = ($widthSetting === '58mm') ? 32 : 42;
         
         $content = "";
-        $content .= str_pad(\App\Models\Setting::get('pdf_logo_text', 'sienteERP POS'), $chars, " ", STR_PAD_BOTH) . "\n";
+        $content .= str_pad(\App\Models\Setting::get('pdf_logo_text', 'sientiaERP POS'), $chars, " ", STR_PAD_BOTH) . "\n";
         $content .= str_repeat("-", $chars) . "\n";
         
         $content .= "TICKET: " . str_pad($record->numero ?? 'BORRADOR', $chars - 8, " ", STR_PAD_LEFT) . "\n";

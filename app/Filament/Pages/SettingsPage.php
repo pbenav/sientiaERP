@@ -40,10 +40,10 @@ class SettingsPage extends Page
         $this->form->fill([
             // General
             'pdf_logo_type' => Setting::get('pdf_logo_type', 'text'),
-            'pdf_logo_text' => Setting::get('pdf_logo_text', 'sienteERP System'),
+            'pdf_logo_text' => Setting::get('pdf_logo_text', 'sientiaERP System'),
             'pdf_logo_image' => Setting::get('pdf_logo_image'),
             'pdf_header_html' => Setting::get('pdf_header_html', '<strong>Sientia SL</strong><br>NIF: B12345678'),
-            'pdf_footer_text' => Setting::get('pdf_footer_text', 'sienteERP System'),
+            'pdf_footer_text' => Setting::get('pdf_footer_text', 'sientiaERP System'),
             'currency_symbol' => Setting::get('currency_symbol', '€'),
             'currency_position' => Setting::get('currency_position', 'suffix'),
             'decimal_separator' => str_replace(['comma', 'dot'], [',', '.'], Setting::get('decimal_separator', ',')),

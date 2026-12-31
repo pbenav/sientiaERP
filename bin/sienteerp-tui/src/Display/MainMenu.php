@@ -66,7 +66,7 @@ class MainMenu
             
             // Configurar layout
             $this->layout
-                ->setCompanyName('sienteERP')
+                ->setCompanyName('sientiaERP')
                 ->setTitle('MENÚ PRINCIPAL') // Título fijo o dinámico
                 ->setMenuItems($menuItems)
                 ->setSelectedMenuItem($this->selectedMenuIndex)

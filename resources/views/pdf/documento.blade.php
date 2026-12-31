@@ -190,7 +190,7 @@
                 {{-- Documentos de venta: arriba a la izquierda van los datos de nuestra empresa --}}
                 @php
                     $logoType = App\Models\Setting::get('pdf_logo_type', 'text');
-                    $logoText = App\Models\Setting::get('pdf_logo_text', 'sienteERP System');
+                    $logoText = App\Models\Setting::get('pdf_logo_text', 'sientiaERP System');
                     $logoImage = App\Models\Setting::get('pdf_logo_image');
                 @endphp
 
@@ -357,7 +357,7 @@
     @endif
 
     <div class="footer">
-        {{ App\Models\Setting::get('pdf_footer_text', 'sienteERP System') }}
+        {{ App\Models\Setting::get('pdf_footer_text', 'sientiaERP System') }}
     </div>
 </body>
 

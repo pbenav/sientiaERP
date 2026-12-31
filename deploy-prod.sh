@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Script de Despliegue y Optimización para SienteERP
+# Script de Despliegue y Optimización para sientiaERP
 # Este script automatiza la limpieza de cachés y la preparación de la app para producción.
 
 # Colorines para la consola
@@ -10,7 +10,7 @@ YELLOW='\033[1;33m'
 RED='\033[0;31m'
 NC='\033[0m' # No Color
 
-echo -e "${BLUE}🚀 Iniciando despliegue de SienteERP...${NC}"
+echo -e "${BLUE}🚀 Iniciando despliegue de sientiaERP...${NC}"
 
 # Paso 0: Git (Opcional, se puede descomentar si el despliegue es vía Git)
 # echo -e "${YELLOW}📥 Actualizando código desde Git...${NC}"
@@ -54,4 +54,4 @@ else
     echo -e "${RED}⚠️  No se pudo reiniciar $SERVICE_NAME (comprueba el nombre del servicio).${NC}"
 fi
 
-echo -e "${GREEN}✨ ¡SienteERP actualizado y optimizado con éxito!${NC}"
+echo -e "${GREEN}✨ ¡sientiaERP actualizado y optimizado con éxito!${NC}"

@@ -18,7 +18,7 @@ class FullScreenLayout
     private int $height;
     
     // Configuración
-    private string $companyName = 'sienteERP';
+    private string $companyName = 'sientiaERP';
     private string $currentTitle = '';
     private array $menuItems = [];
     private int $selectedMenuItem = 0;

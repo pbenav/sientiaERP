@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'sienteERP'),    
+    'name' => env('APP_NAME', 'sientiaERP'),    
     'version' => env('APP_VERSION', '0.3.0'),
 
     /*

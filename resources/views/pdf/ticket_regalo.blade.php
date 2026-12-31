@@ -81,7 +81,7 @@
 
 <body>
     <div class="header">
-        <span class="company-name">{{ App\Models\Setting::get('pdf_logo_text', 'sienteERP POS') }}</span>
+        <span class="company-name">{{ App\Models\Setting::get('pdf_logo_text', 'sientiaERP POS') }}</span>
         {!! App\Models\Setting::get('pdf_header_html', 'NIF: B12345678') !!}
     </div>
 

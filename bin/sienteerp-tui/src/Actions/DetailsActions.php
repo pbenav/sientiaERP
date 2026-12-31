@@ -90,7 +90,7 @@ class DetailsActions
         $running = true;
         while ($running) {
             $layout = new \App\SienteErpTui\Display\FullScreenLayout($this->screen);
-            $layout->setCompanyName('sienteERP')
+            $layout->setCompanyName('sientiaERP')
                    ->setTitle("{$tipoLabel}: {$numero}");
                    
             $layout->render(function($width, $height) use ($doc) {

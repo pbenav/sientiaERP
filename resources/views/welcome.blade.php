@@ -16,7 +16,7 @@
         }
         </script>
 
-        <title>{{ config('app.name', 'sienteERP') }} - Gestión Empresarial Inteligente</title>
+        <title>{{ config('app.name', 'sientiaERP') }} - Gestión Empresarial Inteligente</title>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
