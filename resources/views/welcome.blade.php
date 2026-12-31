@@ -61,7 +61,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                 </div>
-                <span class="text-2xl font-bold tracking-tight text-white">siente<span class="text-blue-400">ERP</span></span>
+                <span class="text-2xl font-bold tracking-tight text-white">sientia<span class="text-blue-400">ERP</span></span>
             </div>
             
             <a href="{{ url('/admin/login') }}" class="group relative px-6 py-2.5 rounded-full overflow-hidden bg-white/10 hover:bg-white/20 transition-all duration-300 border border-white/5 hover:border-white/20">
@@ -140,7 +140,7 @@
         <footer class="relative z-10 border-t border-white/5 py-12 px-6 bg-slate-950/50 backdrop-blur-lg mt-auto font-medium">
             <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-slate-500">
                 <div class="flex items-center gap-2">
-                    <span class="text-xl font-bold tracking-tight text-white mr-4">siente<span class="text-blue-400">ERP</span></span>
+                    <span class="text-xl font-bold tracking-tight text-white mr-4">sientia<span class="text-blue-400">ERP</span></span>
                     <span class="font-bold">© {{ date('Y') }} <a href="https://www.sientia.com" class="hover:underline hover:text-blue-400 text-slate-400 transition-colors">Sientia</a></span>
                     <span class="mx-1">|</span>
                     <span>v{{ config('app.version', '2.0.0') }}</span>
